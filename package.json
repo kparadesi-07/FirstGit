@@ -1,0 +1,13 @@
+{
+  "name": "chat-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/agent.js",
+    "dev": "node --watch src/agent.js"
+  },
+  "dependencies": {
+    "openai": "^4.70.0",
+    "dotenv": "^16.4.5"
+  }
+}
